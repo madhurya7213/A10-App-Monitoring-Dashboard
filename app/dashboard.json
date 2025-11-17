@@ -1,0 +1,42 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "Node.js App Monitoring",
+    "timezone": "browser",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "CPU Usage",
+        "targets": [
+          {
+            "expr": "process_cpu_user_seconds_total",
+            "legendFormat": "{{instance}}"
+          }
+        ],
+        "gridPos": {"x":0,"y":0,"w":12,"h":8}
+      },
+      {
+        "type": "graph",
+        "title": "Memory Usage",
+        "targets": [
+          {
+            "expr": "process_resident_memory_bytes",
+            "legendFormat": "{{instance}}"
+          }
+        ],
+        "gridPos": {"x":12,"y":0,"w":12,"h":8}
+      },
+      {
+        "type": "graph",
+        "title": "HTTP Request Duration",
+        "targets": [
+          {
+            "expr": "http_request_duration_seconds",
+            "legendFormat": "{{route}}"
+          }
+        ],
+        "gridPos": {"x":0,"y":8,"w":24,"h":8}
+      }
+    ]
+  }
+}
